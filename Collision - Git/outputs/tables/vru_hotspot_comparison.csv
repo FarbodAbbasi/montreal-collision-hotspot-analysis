@@ -1,0 +1,4 @@
+comparison,top_20_overlap_count,top_20_overlap_share
+Overall vs pedestrian,1,0.05
+Overall vs cyclist,1,0.05
+Pedestrian vs cyclist,0,0.0

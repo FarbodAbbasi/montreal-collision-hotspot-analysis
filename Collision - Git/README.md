@@ -56,11 +56,11 @@ Full details are in [docs/methodology.md](docs/methodology.md).
 
 ### Overall collision concentrations
 
-![Overall collision hotspot map](outputs/maps/overall_collision_hotspots.png)
+![Overall collision hotspot map](outputs/maps/overall_collision_hotspots_improved.png)
 
 ### Severe collision concentrations
 
-![Severe collision hotspot map](outputs/maps/severe_collision_hotspots.png)
+![Severe collision hotspot map](outputs/maps/severe_collision_hotspots_improved.png)
 
 ### Pedestrian and cyclist patterns
 
